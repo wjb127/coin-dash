@@ -1,0 +1,25 @@
+; Coin Dash - Godot 4.7 C# 샘플 게임
+; 화살표/WASD 이동, 30초 안에 코인 줍기
+
+config_version=5
+
+[application]
+
+config/name="Coin Dash"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.7", "C#", "Forward Plus")
+
+[dotnet]
+
+project/assembly_name="coin-dash"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.09, 0.11, 0.18, 1)
